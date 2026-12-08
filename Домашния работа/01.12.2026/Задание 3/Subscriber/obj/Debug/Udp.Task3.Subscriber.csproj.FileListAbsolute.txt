@@ -1,0 +1,7 @@
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\bin\Debug\Udp.Task3.Subscriber.exe.config
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\bin\Debug\Udp.Task3.Subscriber.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\bin\Debug\Udp.Task3.Subscriber.pdb
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\obj\Debug\Udp.Task3.Subscriber.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\obj\Debug\Udp.Task3.Subscriber.csproj.CoreCompileInputs.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\obj\Debug\Udp.Task3.Subscriber.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Subscriber\obj\Debug\Udp.Task3.Subscriber.pdb
