@@ -1,0 +1,7 @@
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\bin\Debug\Quotes.Task3.Client.exe.config
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\bin\Debug\Quotes.Task3.Client.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\bin\Debug\Quotes.Task3.Client.pdb
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\obj\Debug\Quotes.Task3.Client.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\obj\Debug\Quotes.Task3.Client.csproj.CoreCompileInputs.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\obj\Debug\Quotes.Task3.Client.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\26.11.2026\Задание 3\Client\obj\Debug\Quotes.Task3.Client.pdb

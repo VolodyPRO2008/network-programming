@@ -1,0 +1,7 @@
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\bin\Debug\Udp.Task3.Sender.exe.config
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\bin\Debug\Udp.Task3.Sender.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\bin\Debug\Udp.Task3.Sender.pdb
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\obj\Debug\Udp.Task3.Sender.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\obj\Debug\Udp.Task3.Sender.csproj.CoreCompileInputs.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\obj\Debug\Udp.Task3.Sender.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 3\Sender\obj\Debug\Udp.Task3.Sender.pdb

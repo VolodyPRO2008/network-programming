@@ -1,0 +1,7 @@
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\bin\Debug\Currency.Task4.Client.exe.config
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\bin\Debug\Currency.Task4.Client.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\bin\Debug\Currency.Task4.Client.pdb
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\obj\Debug\Currency.Task4.Client.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\obj\Debug\Currency.Task4.Client.csproj.CoreCompileInputs.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\obj\Debug\Currency.Task4.Client.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\27.11.2026\Задание 4\Client\obj\Debug\Currency.Task4.Client.pdb

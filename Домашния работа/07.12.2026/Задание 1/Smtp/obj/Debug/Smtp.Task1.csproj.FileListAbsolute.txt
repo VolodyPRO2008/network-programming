@@ -1,0 +1,8 @@
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\bin\Debug\smtp.txt
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\bin\Debug\Smtp.Task1.exe.config
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\bin\Debug\Smtp.Task1.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\bin\Debug\Smtp.Task1.pdb
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\obj\Debug\Smtp.Task1.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\obj\Debug\Smtp.Task1.csproj.CoreCompileInputs.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\obj\Debug\Smtp.Task1.exe
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\07.12.2026\Задание 1\Smtp\obj\Debug\Smtp.Task1.pdb
