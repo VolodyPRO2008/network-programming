@@ -1,0 +1,2 @@
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Практическая работа\(27.11.2026)\Launcher\obj\Debug\Launcher.csproj.AssemblyReference.cache
+C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Практическая работа\(27.11.2026)\Launcher\obj\Debug\Launcher.csproj.CoreCompileInputs.cache

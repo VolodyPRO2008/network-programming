@@ -1,7 +1,0 @@
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\bin\Debug\Udp.Task1.Receiver.exe.config
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\bin\Debug\Udp.Task1.Receiver.exe
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\bin\Debug\Udp.Task1.Receiver.pdb
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\obj\Debug\Udp.Task1.Receiver.csproj.AssemblyReference.cache
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\obj\Debug\Udp.Task1.Receiver.csproj.CoreCompileInputs.cache
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\obj\Debug\Udp.Task1.Receiver.exe
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\01.12.2026\Задание 1\Receiver\obj\Debug\Udp.Task1.Receiver.pdb

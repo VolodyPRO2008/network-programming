@@ -1,0 +1,6 @@
+﻿# Параметры FTP-сервера.
+# Публичный тестовый сервер (может быть недоступен) или локальный,
+# например: server=ftp://127.0.0.1:2121
+server=ftp://ftp.dlptest.com
+user=dlpuser
+pass=rNrKYTX9g7z3RgJRmxWu

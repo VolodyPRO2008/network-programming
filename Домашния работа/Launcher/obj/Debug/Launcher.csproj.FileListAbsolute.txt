@@ -1,7 +1,0 @@
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\bin\Debug\Launcher.exe.config
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\bin\Debug\Launcher.exe
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\bin\Debug\Launcher.pdb
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\obj\Debug\Launcher.csproj.AssemblyReference.cache
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\obj\Debug\Launcher.csproj.CoreCompileInputs.cache
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\obj\Debug\Launcher.exe
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\Launcher\obj\Debug\Launcher.pdb

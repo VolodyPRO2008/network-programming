@@ -1,7 +1,0 @@
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\bin\Debug\Practical.Task4.Server.exe.config
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\bin\Debug\Practical.Task4.Server.exe
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\bin\Debug\Practical.Task4.Server.pdb
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\obj\Debug\Practical.Task4.Server.csproj.AssemblyReference.cache
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\obj\Debug\Practical.Task4.Server.csproj.CoreCompileInputs.cache
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\obj\Debug\Practical.Task4.Server.exe
-C:\Users\Володя\Documents\Проект по умолчанию\Сетевое программирование\Домашния работа\24.11.2026(1)\Задание 4\Server\obj\Debug\Practical.Task4.Server.pdb

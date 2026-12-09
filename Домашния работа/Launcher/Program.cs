@@ -208,6 +208,62 @@ namespace Homeworks.Launcher
                 Server = @"07.12.2026\Задание 1\Smtp\bin\Debug\Smtp.Task1.exe",
                 Port = 587,
                 Hint = "Заполните smtp.txt рядом с exe (сервер, логин, пароль, кому) или введите данные в консоли. Нужен пароль приложения."
+            },
+            new TaskInfo
+            {
+                Number = 22,
+                Title = "08.12.2026 - Задание 1: игра в кости (random.org)",
+                Server = @"08.12.2026\Задание 1\Dice\bin\Debug\Dice.Task1.exe",
+                Port = 443,
+                Hint = "Выберите режим и нажимайте «Бросить кости». Значения приходят с random.org; ключ API можно указать в randomorg.txt."
+            },
+            new TaskInfo
+            {
+                Number = 23,
+                Title = "08.12.2026 - Задание 2: игра в кости с анимацией",
+                Server = @"08.12.2026\Задание 2\Dice\bin\Debug\Dice.Task2.exe",
+                Port = 443,
+                Hint = "То же самое, но кости нарисованы и «крутятся» во время запроса к random.org."
+            },
+            new TaskInfo
+            {
+                Number = 24,
+                Title = "08.12.2026 - Задание 3: поиск информации на сайте",
+                Server = @"08.12.2026\Задание 3\Search\bin\Debug\Search.Task3.exe",
+                Port = 80,
+                Hint = "Укажите адрес сайта и текст: приложение обойдёт страницы и запишет совпадения в search_log.txt."
+            },
+            new TaskInfo
+            {
+                Number = 25,
+                Title = "08.12.2026 - Задание 4: поиск с ограничением времени",
+                Server = @"08.12.2026\Задание 4\Search\bin\Debug\Search.Task4.exe",
+                Port = 80,
+                Hint = "Задайте «Лимит, с»: по истечении времени поиск остановится, а найденное останется в журнале."
+            },
+            new TaskInfo
+            {
+                Number = 26,
+                Title = "08.12.2026 - Задание 5: пауза и повторный запуск поиска",
+                Server = @"08.12.2026\Задание 5\Search\bin\Debug\Search.Task5.exe",
+                Port = 80,
+                Hint = "Во время поиска доступны «Пауза»/«Продолжить» и «Начать заново»."
+            },
+            new TaskInfo
+            {
+                Number = 27,
+                Title = "08.12.2026 - Задание 6: поиск с управлением потоками",
+                Server = @"08.12.2026\Задание 6\Search\bin\Debug\Search.Task6.exe",
+                Port = 80,
+                Hint = "Меняйте «Потоков» прямо во время поиска: число рабочих потоков применяется сразу."
+            },
+            new TaskInfo
+            {
+                Number = 28,
+                Title = "08.12.2026(1) - Задание 1: FTP-клиент для резервного копирования",
+                Server = @"08.12.2026(1)\Задание 1\Ftp\bin\Debug\Ftp.Task1.exe",
+                Port = 21,
+                Hint = "Меню: 1 — список файлов, 2 — загрузить backup.txt, 3 — скачать test.txt, 4 — выход, 5 — удалить файл. Сервер и логин — в ftp.txt."
             }
         };
 
@@ -255,7 +311,7 @@ namespace Homeworks.Launcher
                 int number;
                 if (!int.TryParse(input, out number))
                 {
-                    Console.WriteLine("Введите число от 0 до 21.");
+                    Console.WriteLine("Введите число от 0 до 28.");
                     Console.WriteLine();
                     continue;
                 }
@@ -302,7 +358,7 @@ namespace Homeworks.Launcher
             TaskInfo task = FindTask(number);
             if (task == null)
             {
-                Console.WriteLine("Задания с номером " + number + " нет. Допустимо 1..21.");
+                Console.WriteLine("Задания с номером " + number + " нет. Допустимо 1..28.");
                 return false;
             }
 

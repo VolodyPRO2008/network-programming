@@ -1,0 +1,7 @@
+﻿# Значения по умолчанию для полей окна.
+# Измените адрес сайта и текст поиска под своё задание.
+url=https://example.com
+query=domain
+maxpages=30
+seconds=0
+threads=4

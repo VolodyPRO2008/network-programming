@@ -1,9 +1,0 @@
-﻿# Настройки SMTP для Smtp.Task1.
-# Заполните значения и пересоберите проект (или введите их при запуске).
-# Пустые login/password/to программа спросит в консоли.
-server=smtp.yandex.ru
-port=587
-ssl=true
-login=
-password=
-to=

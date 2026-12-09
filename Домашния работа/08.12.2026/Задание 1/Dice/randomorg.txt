@@ -1,0 +1,5 @@
+﻿# Настройки random.org (необязательно).
+# Без ключа используется публичный endpoint https://www.random.org/integers/.
+# С ключом (https://api.random.org/my-account) запросы идут через JSON-RPC.
+key=
+url=https://www.random.org
